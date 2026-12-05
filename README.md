@@ -1,7 +1,7 @@
-# Attention U-Net — a controlled ablation study
+# Attention U-Net : a controlled ablation study
 [Technical report (French, PDF)](docs/report_Mineto_Maurel.pdf)
 
-**3D multi-organ segmentation of abdominal MRI · Deep learning · Medical imaging · Model interpretability**
+**3D multi-organ segmentation of abdominal MRI / Deep learning / Medical imaging / Model interpretability**
 
 [![Python](https://img.shields.io/badge/Python-3.x-3776AB)](https://www.python.org/) [![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-EE4C2C)](https://pytorch.org/) [![Dataset](https://img.shields.io/badge/Dataset-CHAOS-177E89)](#dataset-and-methodology)
 
