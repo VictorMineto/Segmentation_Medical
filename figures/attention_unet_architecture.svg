@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" role="img" aria-labelledby="title desc">
+<title id="title">3D Attention U-Net architecture</title><desc id="desc">Four encoder blocks, bottleneck, four decoder blocks, gates 2, 3 and 4 modulated by a shared bottleneck-derived signal. Level 1 skip is direct.</desc>
+<defs>
+<marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#334155"/></marker>
+<marker id="gateArrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#a16207"/></marker>
+<marker id="contextArrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#7c3aed"/></marker>
+</defs>
+<rect x="1" y="1" width="998" height="598" rx="18" fill="#fff" stroke="#dbe3ec" stroke-width="2"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#172334">
+<text x="32" y="34" font-size="21" font-weight="700">3D Attention U-Net</text>
+<text x="968" y="33" font-size="13" text-anchor="end" fill="#64748b">Implemented network topology</text>
+<text x="175" y="65" text-anchor="middle" font-size="13" font-weight="700" fill="#0369a1">ENCODER · 3D CONVOLUTIONS</text>
+<text x="825" y="65" text-anchor="middle" font-size="13" font-weight="700" fill="#047857">DECODER · UPSAMPLE + CONCAT</text>
+<rect x="60" y="77" width="230" height="40" rx="8" fill="#f1f5f9" stroke="#94a3b8"/><text x="175" y="102" font-size="15" font-weight="700" text-anchor="middle">3D MRI patch</text>
+<rect x="710" y="77" width="230" height="40" rx="8" fill="#f1f5f9" stroke="#94a3b8"/><text x="825" y="102" font-size="15" font-weight="700" text-anchor="middle">5-class voxel logits</text>
+<g stroke="#334155" stroke-width="2.2" fill="none" marker-end="url(#arrow)">
+<path d="M175 117 V136"/><path d="M175 180 V216"/><path d="M175 260 V296"/><path d="M175 340 V376"/>
+<path d="M175 420 V486 H367"/><path d="M633 486 H825 V420"/>
+<path d="M825 376 V340"/><path d="M825 296 V260"/><path d="M825 216 V180"/><path d="M825 136 V117"/>
+</g>
+<g fill="#64748b" font-size="12" font-weight="600"><text x="191" y="202">pool</text><text x="191" y="282">pool</text><text x="191" y="362">pool</text><text x="191" y="455">pool</text><text x="841" y="202">up</text><text x="841" y="282">up</text><text x="841" y="362">up</text><text x="841" y="455">up</text></g>
+<g fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5">
+<rect x="60" y="136" width="230" height="44" rx="8"/><rect x="60" y="216" width="230" height="44" rx="8"/><rect x="60" y="296" width="230" height="44" rx="8"/><rect x="60" y="376" width="230" height="44" rx="8"/>
+</g>
+<g fill="#d1fae5" stroke="#059669" stroke-width="1.5">
+<rect x="710" y="136" width="230" height="44" rx="8"/><rect x="710" y="216" width="230" height="44" rx="8"/><rect x="710" y="296" width="230" height="44" rx="8"/><rect x="710" y="376" width="230" height="44" rx="8"/>
+</g>
+<g font-size="15" font-weight="700" text-anchor="middle">
+<text x="175" y="163">Encoder 1</text><text x="175" y="243">Encoder 2</text><text x="175" y="323">Encoder 3</text><text x="175" y="403">Encoder 4</text>
+<text x="825" y="163">Decoder 1</text><text x="825" y="243">Decoder 2</text><text x="825" y="323">Decoder 3</text><text x="825" y="403">Decoder 4</text>
+</g>
+<rect x="367" y="463" width="266" height="46" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="500" y="491" text-anchor="middle" font-size="16" font-weight="700">Bottleneck</text>
+<path d="M290 158 H710" stroke="#334155" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/><rect x="423" y="144" width="154" height="27" rx="6" fill="#fff"/><text x="500" y="162" text-anchor="middle" font-size="13" fill="#334155" font-weight="700">Direct skip (level 1)</text>
+<g stroke="#7c3aed" stroke-width="2" fill="none" stroke-dasharray="6 5">
+<path d="M500 463 V444 H624 V193"/><path d="M624 193 H500 V216" marker-end="url(#contextArrow)"/><path d="M624 273 H500 V296" marker-end="url(#contextArrow)"/><path d="M624 353 H500 V376" marker-end="url(#contextArrow)"/>
+</g>
+<g stroke="#a16207" stroke-width="2.2" fill="none" marker-end="url(#gateArrow)">
+<path d="M290 238 H414"/><path d="M586 238 H710"/><path d="M290 318 H414"/><path d="M586 318 H710"/><path d="M290 398 H414"/><path d="M586 398 H710"/>
+</g>
+<g fill="#fef3c7" stroke="#d97706" stroke-width="1.5">
+<rect x="414" y="216" width="172" height="44" rx="8"/><rect x="414" y="296" width="172" height="44" rx="8"/><rect x="414" y="376" width="172" height="44" rx="8"/>
+</g>
+<g font-size="14" font-weight="700" text-anchor="middle" fill="#92400e">
+<text x="500" y="243">Attention gate 2</text><text x="500" y="323">Attention gate 3</text><text x="500" y="403">Attention gate 4</text>
+</g>
+<rect x="375" y="429" width="246" height="25" rx="6" fill="#fff"/><text x="498" y="446" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">Shared gating signal g</text>
+<path d="M32 533 H968" stroke="#e2e8f0"/>
+<g font-size="13" fill="#475569">
+<path d="M60 559 H104" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/><text x="116" y="564">Feature flow / direct skip</text>
+<path d="M365 559 H409" stroke="#a16207" stroke-width="2.2" marker-end="url(#gateArrow)"/><text x="421" y="564">Gated skip connection</text>
+<path d="M686 559 H730" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#contextArrow)"/><text x="742" y="564">Context from bottleneck</text>
+</g></g></svg>
