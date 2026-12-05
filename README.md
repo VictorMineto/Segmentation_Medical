@@ -27,7 +27,7 @@ Both networks use a 3D encoder–decoder with four skip connections. In **Attent
 ### How an attention gate works
 
 $$
-\alpha_i=\operatorname{Upsample}\left(\sigma\left(\psi_i\left(\operatorname{ReLU}(\theta_i(x_i)+\operatorname{Resize}(\phi_i(g)))\right)\right)\right)
+\alpha_i=\mathrm{Upsample}\left(\sigma\left(\psi_i\left(\mathrm{ReLU}(\theta_i(x_i)+\mathrm{Resize}(\phi_i(g)))\right)\right)\right)
 $$
 
 - $x_i$: encoder features; $g$: coarse contextual features. Learned 3D convolutions project both tensors to a compatible feature space.
