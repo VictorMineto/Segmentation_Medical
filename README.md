@@ -29,7 +29,8 @@ $$
 \alpha_i=\mathrm{Upsample}\left(\sigma\left(\psi_i\left(\mathrm{ReLU}(\theta_i(x_i)+\mathrm{Resize}(\phi_i(g)))\right)\right)\right)
 $$
 
-- $x_i$: encoder features; $g$: coarse contextual features. Learned 3D convolutions project both tensors to a compatible feature space.
+- $x_i$: encoder features
+- $g$: coarse contextual features. Learned 3D convolutions project both tensors to a compatible feature space.
 - $\alpha_i\in[0,1]$: spatial attention coefficients, obtained with a sigmoid and resized to the encoder resolution.
 - The gate multiplies $x_i$ by $\alpha_i$, applies a $1\times1\times1$ convolution and batch normalization, then passes the filtered features to the decoder.
 
@@ -50,7 +51,7 @@ CHAOS abdominal T2-SPIR MRI: 20 annotated patient volumes, split into 14 trainin
 
 ## Results on test set :
 
-Dice coefficient per organ :
+Dice score per organ :
 
 | Organ | U-Net : A | Attention U-Net : A | U-Net : C | Attention U-Net : C |
 |---|---:|---:|---:|---:|
