@@ -1,0 +1,9 @@
+case,type,selected,other_copy,comparison
+01-T2SPIR,src,/Users/juliemaurel/Documents/UE_D/U_net_project/MR-dataset/01-T2SPIR-src.nii.gz,/Users/juliemaurel/Documents/UE_D/U_net_project/MR-dataset/01-T2SPIR-src.nii,IDENTICAL
+01-T2SPIR,mask,/Users/juliemaurel/Documents/UE_D/U_net_project/MR-dataset/01-T2SPIR-mask.nii.gz,/Users/juliemaurel/Documents/UE_D/U_net_project/MR-dataset/01-T2SPIR-mask 2.nii,IDENTICAL
+01-T2SPIR,mask,/Users/juliemaurel/Documents/UE_D/U_net_project/MR-dataset/01-T2SPIR-mask.nii.gz,/Users/juliemaurel/Documents/UE_D/U_net_project/MR-dataset/01-T2SPIR-mask.nii,IDENTICAL
+03-T2SPIR,src,/Users/juliemaurel/Documents/UE_D/U_net_project/MR-dataset/03-T2SPIR-src.nii.gz,/Users/juliemaurel/Documents/UE_D/U_net_project/MR-dataset/03-T2SPIR-src.nii,IDENTICAL
+10-T2SPIR,src,/Users/juliemaurel/Documents/UE_D/U_net_project/MR-dataset/10-T2SPIR-src.nii.gz,/Users/juliemaurel/Documents/UE_D/U_net_project/MR-dataset/10-T2SPIR-src.nii,IDENTICAL
+20-T2SPIR,src,/Users/juliemaurel/Documents/UE_D/U_net_project/MR-dataset/20-T2SPIR-src.nii.gz,/Users/juliemaurel/Documents/UE_D/U_net_project/MR-dataset/20-T2SPIR-src.nii,IDENTICAL
+31-T2SPIR,src,/Users/juliemaurel/Documents/UE_D/U_net_project/MR-dataset/31-T2SPIR-src.nii.gz,/Users/juliemaurel/Documents/UE_D/U_net_project/MR-dataset/31-T2SPIR-src.nii,IDENTICAL
+31-T2SPIR,mask,/Users/juliemaurel/Documents/UE_D/U_net_project/MR-dataset/31-T2SPIR-mask.nii.gz,/Users/juliemaurel/Documents/UE_D/U_net_project/MR-dataset/31-T2SPIR-mask.nii,IDENTICAL
