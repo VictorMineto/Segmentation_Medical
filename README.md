@@ -35,7 +35,7 @@ $$
 
 Unlike a standard skip connection, this mechanism can suppress irrelevant spatial responses while retaining useful anatomical detail.
 
-[Network implementation](Attention-Gated-Networks/models/networks/unet_grid_attention_3D.py) · [Attention gate implementation](Attention-Gated-Networks/models/layers/grid_attention_layer.py)
+[Network implementation](Attention-Gated-Networks/models/networks/unet_grid_attention_3D.py) & [Attention gate implementation](Attention-Gated-Networks/models/layers/grid_attention_layer.py)
 
 ## Dataset and methodology
 
@@ -43,14 +43,14 @@ CHAOS abdominal T2-SPIR MRI: 20 annotated patient volumes, split into 14 trainin
 
 | Experiment | Training strategy |
 |---|---|
-| A — Baseline | Cross-entropy, random crops |
+| A (Baseline) | Cross-entropy, random crops |
 | B | Soft Dice loss, random crops |
-| C — Targeted crops | Cross-entropy, 70% organ-centered crops / 30% random crops |
+| C (Targeted crops) | Cross-entropy, 70% organ-centered crops / 30% random crops |
 | D | Targeted crops + random gamma contrast |
 
 ## Results on test set :
 
-**Dice coefficient per organ** (three held-out patients; higher is better). The best reported score in each row is bold.
+Dice coefficient per organ :
 
 | Organ | U-Net : A | Attention U-Net : A | U-Net : C | Attention U-Net : C |
 |---|---:|---:|---:|---:|
@@ -65,7 +65,6 @@ CHAOS abdominal T2-SPIR MRI: 20 annotated patient volumes, split into 14 trainin
 |---|---:|---:|
 | Parameters | 1,965,349 | 2,221,832 |
 | Median forward latency (NVIDIA L4, FP32) | 137.81 ms | 148.31 ms |
-
 
 
 ## References
