@@ -1,0 +1,11 @@
+# Direct notebook and demo dependencies (not a fully locked training environment)
+numpy
+pandas
+matplotlib>=3.6
+nibabel
+SimpleITK
+scipy
+scikit-learn
+jupyterlab
+ipython
+streamlit>=1.30

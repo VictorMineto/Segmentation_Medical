@@ -1,0 +1,7 @@
+split,configuration,unet_3d,attention_unet_3d
+validation,A_baseline,0.5572,0.5470
+validation,B_dice_loss,0.5272,0.5331
+validation,C_organ_centered_crops,0.5234,0.5680
+validation,D_crops_gamma,0.5517,0.5484
+test,A_baseline,0.8537,0.8517
+test,C_organ_centered_crops,0.8267,0.8577

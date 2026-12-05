@@ -1,0 +1,28 @@
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
+# External implementation, datasets and experiment outputs
+/Attention-Gated-Networks/
+/MR-dataset-split/
+/experiences_originales/
+/demo_data*/
+/demo_data*.zip
+*.nii
+*.nii.gz
+*.dcm
+*.npz
+*.pth
+*.pt
+*.ckpt
+*.pkl
+*.onnx
+*.log
